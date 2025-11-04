@@ -1,0 +1,305 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alugue de Carros</title>
+
+    <link
+      href="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="style03.css" />
+  </head>
+  <body>
+    <header>
+      <div class="app">
+        <img
+          src="https://img.freepik.com/vetores-premium/estrelas-e-carro-com-o-texto-tres-d-icone_1076610-69240.jpg"
+          alt="Logo"
+          width="100"
+        />
+      </div>
+
+      <nav class="app">
+        <ul>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Grupo de Carros</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Rede de Agências</a>
+          </li>
+          <li class="nav-item">
+            <a class="nav-link text-white" href="#">Minha Reserva</a>
+          </li>
+        </ul>
+      </nav>
+
+      <div class="app">
+        <a class="btn btn-outline-light btn-sm mr-2" href="#">Login</a>
+        <a class="btn btn-success btn-sm" href="#">Cadastrar</a>
+      </div>
+    </header>
+
+    <main class="container my-5">
+      <form class="border p-4 rounded bg-light">
+        <h4 class="mb-4">Faça sua Reserva</h4>
+
+        <div class="form-group">
+          <input
+            type="text"
+            class="form-control"
+            name="local"
+            placeholder="Digite o local de retirada"
+          />
+        </div>
+
+        <div class="form-group">
+          <label>Data de Retirada:</label>
+          <input type="date" class="form-control" name="data" />
+        </div>
+
+        <div class="form-group">
+          <label>Hora de Retirada:</label>
+          <input type="time" class="form-control" name="hora" />
+        </div>
+
+        <button type="submit" class="btn btn-primary">Buscar Carros</button>
+      </form>
+    </main>
+
+    <div
+      id="carouselExampleControls"
+      class="carousel slide"
+      data-ride="carousel"
+    >
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img
+            class="d-block w-100"
+            src="https://cdn-site.localiza.com/wp-content/uploads/2023/08/Design-sem-nome-11.png"
+            alt="Slide 1"
+          />
+        </div>
+        <div class="carousel-item">
+          <img
+            class="d-block w-100"
+            src="https://cdn-site.localiza.com/wp-content/uploads/2022/12/BANNER-LP-PF-AM_2-1.png"
+            alt="Slide 2"
+          />
+        </div>
+      </div>
+      <a
+        class="carousel-control-prev"
+        href="#carouselExampleControls"
+        role="button"
+        data-slide="prev"
+      >
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+        <span class="sr-only">Anterior</span>
+      </a>
+      <a
+        class="carousel-control-next"
+        href="#carouselExampleControls"
+        role="button"
+        data-slide="next"
+      >
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+        <span class="sr-only">Próximo</span>
+      </a>
+    </div>
+
+    <div class="app">
+      <div class="imagen">
+        <img
+          src="https://www.webmotors.com.br/imagens/prod/348899/HONDA_CITY_1.5_IVTEC_FLEX_TOURING_CVT_3488991529335395.webp"
+          alt="Descrição da imagem"
+          width="400"
+        />
+        <h3>Honda City Hatch</h3>
+        <p class="preço">R$ 242,95</p>
+        <button>RESERVE AGORA</button>
+      </div>
+
+      <div class="imagen">
+        <img
+          src="https://production.autoforce.com/uploads/version/profile_image/11087/model_main_webp_comprar-drive-1-3-automatico_0648128fc5.png.webp"
+          alt="Descrição da imagem"
+          width="400"
+        />
+        <h3>Fiat Pulse</h3>
+        <p class="preço">R$ 545,00</p>
+        <button>RESERVE AGORA</button>
+      </div>
+
+      <div class="imagen">
+        <img
+          src="https://www.webmotors.com.br/imagens/prod/379846/CHEVROLET_EQUINOX_1.5_16V_TURBO_GASOLINA_RS_AWD_AUTOMATICO_37984616215209445.webp"
+          alt="Descrição da imagem"
+          width="400"
+        />
+        <h3>Equinox 1.5</h3>
+        <p class="preço">R$ 956,00</p>
+        <button>RESERVE AGORA</button>
+      </div>
+
+      <div class="imagen">
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMUZl9NktQxiCiCrungXUCGjN-rapTGf7FGLB-EgH4OMmybCfnyAlJ9cFow7676zmDm-g&usqp=CAU"
+          alt="Descrição da imagem"
+          width="400"
+        />
+        <h3>Jeep Compass Blindado ou similar</h3>
+        <p class="preço">R$ 800,00</p>
+        <button>RESERVE AGORA</button>
+      </div>
+
+      <div class="imagen">
+        <img
+          src="https://production.autoforce.com/uploads/version/profile_image/10036/comprar-performance-black-40-tfsi-s-tronic_7738837bc4.png"
+          alt="Descrição da imagem"
+          width="400"
+        />
+        <h3>Audi A3 Sedan AT Hibrido ou similar</h3>
+        <p class="preço">R$ 450,00</p>
+        <button>RESERVE AGORA</button>
+      </div>
+
+      <div class="imagen">
+        <img
+          src="https://revistacarro.com.br/wp-content/uploads/2018/05/nissan_sentra_s_cvt.jpg"
+          alt="Descrição da imagem"
+          width="400"
+        />
+        <h3>Nissan Sentra 2.0 ou similar</h3>
+        <p class="preço">R$ 697,00</p>
+        <button>RESERVE AGORA</button>
+      </div>
+
+      <div class="imagen">
+        <img
+          src="https://www.autocerto.com/fotos/1853/731944/11.jpg"
+          alt="Descrição da imagem"
+          width="400"
+        />
+        <h3>Fiat Toro 2.0 4x4 Turbo ou similar</h3>
+        <p class="preço">R$ 1.888,00</p>
+        <button>RESERVE AGORA</button>
+      </div>
+
+      <div class="imagen">
+        <img
+          src="https://www.nissan-cdn.net/content/dam/Nissan/br/site/veiculos/frontier-my25/versoes/se-at.webp"
+          alt="Descrição da imagem"
+          width="400"
+        />
+        <h3>GM S10 (aut/manual), Nissan Frontier AT ou similar*</h3>
+        <p class="preço">R$ 266,00</p>
+        <button>RESERVE AGORA</button>
+      </div>
+
+      <div class="imagen">
+        <img
+          src="https://production.autoforce.com/uploads/version/profile_image/12152/model_main_webp_comprar-gli_1ce4669c6c.png.webp"
+          alt="Descrição da imagem"
+          width="400"
+        />
+        <h3>corolla 2025</h3>
+        <p class="preço">R$ 453,00</p>
+        <button>RESERVE AGORA</button>
+      </div>
+
+      <div class="imagen">
+        <img
+          src="https://production.autoforce.com/uploads/version/profile_image/12024/model_middle_webp_comprar-diamond_f5acf3d719.png.webp"
+          alt="Descrição da imagem"
+          width="400"
+        />
+        <h3>sw4 2025</h3>
+        <p class="preço">R$ 321,00</p>
+        <button>RESERVE AGORA</button>
+      </div>
+    </div>
+
+    <script src="https://code.jquery.com/jquery-3.5.1.slim.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/popper.js@1.16.1/dist/umd/popper.min.js"></script>
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.min.js"></script>
+
+    <div class="app">
+      <div class="cv">
+        <img
+          src="https://www.agrofoto.pl/reklama/images/home/aplikacja_mobilna.png"
+          alt=""
+          width="100"
+        />
+        <h4>Retirada Digital</h4>
+        <p>
+          Retire seu carro em até 5<br />
+          minutos, sem enfrentar filas.<br />
+        </p>
+        <button>Saiba mais</button>
+      </div>
+
+      <div class="cv">
+        <img
+          src="https://www.merendacarservice.it/wp-content/uploads/2018/03/auto-sostitutiva.png "
+          alt=""
+          width="100"
+        />
+        <h4>Adicionais</h4>
+        <p>
+          Pra que sua viagem seja ainda <br />
+          mais simples e prazerosa!<br />
+        </p>
+        <button>Saiba mais</button>
+      </div>
+
+      <div class="cv">
+        <img
+          src="https://cdn-site.localiza.com/wp-content/uploads/2020/10/3-1.png"
+          alt=""
+          width="100"
+        />
+        <h4>Portal do Cliente</h4>
+        <p>
+          Tudo que você precisa, em um só<br />
+          lugar.<br />
+        </p>
+        <button>Saiba mais</button>
+      </div>
+    </div>
+
+    <footer>
+      <!DOCTYPE html>
+      <html lang="pt-BR">
+        <head>
+          <meta charset="UTF-8" />
+          <title>Layout Básico</title>
+        </head>
+        <body>
+          <header>
+            <h1>Minha Página</h1>
+          </header>
+
+          <nav>
+            <ul>
+              <li><a href="#">Início</a></li>
+              <li><a href="#">Sobre</a></li>
+              <li><a href="#">Serviços</a></li>
+              <li><a href="#">Contato</a></li>
+            </ul>
+          </nav>
+
+          <main>
+            <h2>Bem-vindo!</h2>
+            <p>Este é o conteúdo principal da página.</p>
+          </main>
+
+          <footer>
+            <p>© 2025 Minha Página.</p>
+          </footer>
+        </body>
+      </html>
+    </footer>
+  </body>
+</html>
