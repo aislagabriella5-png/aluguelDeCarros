@@ -1,27 +1,22 @@
-*{
+* {
   box-sizing: border-box;
   margin: 0;
   padding: 0;
 }
 
-
-
 body {
-  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
   background-color: #dfe7e2;
 }
 
-
 header {
-   background-color: #343a40;
+  background-color: #343a40;
   padding: 10px 20px;
   display: flex;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
-  
 }
-
 
 header .app {
   display: flex;
@@ -57,9 +52,7 @@ form h4 {
   color: #363232;
 }
 
-
 .carousel {
- 
   margin: 40px auto;
   max-width: 1000px;
   border-radius: 8px;
@@ -69,9 +62,7 @@ form h4 {
 .carousel-item img {
   max-height: 400px;
   object-fit: cover;
- 
 }
-
 
 @media (max-width: 768px) {
   header {
@@ -84,58 +75,57 @@ form h4 {
   }
 }
 
+.imagen {
+  width: 400px;
+  margin: 15px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #fff;
+  display: inline-block;
+  vertical-align: top;
+  box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
+}
 
-  .imagen {
-    width: 240px;
-    margin: 15px;
-    padding: 15px;
-    border: 1px solid #ddd;
-    border-radius: 8px;
-    background-color: #fff;
-    display: inline-block;
-    vertical-align: top;
-    box-shadow: 0 0 8px rgba(0, 0, 0, 0.1);
-  }
+.imagen img {
+  width: 200px;
+  height: auto;
+  border-radius: 6px;
+}
 
-  .imagen img {
-    width: 200px;
-    height: auto;
-    border-radius: 6px;
-  }
+.imagen h3 {
+  font-size: 18px;
+  margin: 10px 0;
+  color: #333;
+}
 
-  .imagen h3 {
-    font-size: 18px;
-    margin: 10px 0;
-    color: #333;
-  }
+.preço {
+  color: #008000;
+  font-weight: bold;
+  font-size: 16px;
+  margin: 8px 0;
+}
 
-  .preço {
-    color: #008000;
-    font-weight: bold;
-    font-size: 16px;
-    margin: 8px 0;
-  }
+.imagen button {
+  background-color: #ff3333;
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  font-size: 14px;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
 
-  .imagen button {
-    background-color: #ff3333;
-    color: white;
-    border: none;
-    padding: 10px 15px;
-    font-size: 14px;
-    border-radius: 5px;
-    cursor: pointer;
-    transition: background-color 0.3s ease;
-  }
-
-  .imagen button:hover {
-    background-color: #cc0000;
-  }
+.imagen button:hover {
+  background-color: #cc0000;
+}
 
 .cv-container {
   display: flex;
   gap: 20px;
-  justify-content: center; 
-  flex-wrap: wrap; 
+  justify-content: center;
+  flex-wrap: wrap;
   padding: 20px;
 }
 
@@ -143,15 +133,11 @@ form h4 {
   background-color: #f9f9f9;
   padding: 20px;
   text-align: center;
-  width: 250px; 
+  width: 250px;
   border-radius: 10px;
   box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
   transition: transform 0.2s;
-
 }
-
-
-
 
 .cv img {
   width: 100px;
@@ -170,7 +156,7 @@ form h4 {
 }
 
 .cv button {
-  background-color: #007bff;
+  background-color: #000000;
   color: white;
   border: none;
   padding: 10px 16px;
@@ -180,20 +166,17 @@ form h4 {
 }
 
 .cv button:hover {
-  background-color: #0056b3;
+  background-color: #000000;
 }
 
-.app{
-  padding: 20px;
-display: flex;
-flex-wrap: wrap;
-align-content: center;
-justify-content: space-evenly;
-align-items: center;
+.app {
+  padding: 10px;
+  display: flex;
+  flex-wrap: wrap;
+  align-content: center;
+  justify-content: space-evenly;
+  align-items: center;
 }
-
-
-
 
 * {
   margin: 0;
@@ -209,14 +192,14 @@ body {
 }
 
 header {
-  background-color: #007bff;
+  background-color: #000000;
   color: white;
   padding: 20px;
   text-align: center;
 }
 
 nav {
-  background-color: #0056b3;
+  background-color: #000000;
 }
 
 nav ul {
@@ -245,19 +228,16 @@ nav ul li a:hover {
 main {
   max-width: 900px;
   margin: 30px auto;
-  background:#007bff;
+  background: #000000;
   padding: 20px;
   border-radius: 8px;
-  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
 }
 
 footer {
-  background-color: #007bff;
+  background-color: #000000;
   color: white;
   text-align: center;
   padding: 15px 0;
   margin-top: 40px;
 }
-
-
-

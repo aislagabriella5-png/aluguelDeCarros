@@ -1,0 +1,33 @@
+body {
+  background: #f3f3f3;
+  font-family: Arial, sans-serif;
+}
+
+.box {
+  max-width: 400px;
+  margin: 80px auto;
+  padding: 25px;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 0 15px rgba(0, 0, 0, 0.15);
+}
+
+.box h3 {
+  text-align: center;
+  margin-bottom: 25px;
+}
+
+.box a {
+  color: #007bff;
+  text-decoration: none;
+}
+
+.box a:hover {
+  text-decoration: underline;
+}
+
+.btn-custom {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+}

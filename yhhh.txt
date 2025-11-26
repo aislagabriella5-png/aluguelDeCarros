@@ -1,0 +1,45 @@
+ <input type="text"  name="" placeholder="Digite o local de retiradas">
+     <input type="" name="" placeholder="Data ">
+     <input type="text"  name="" placeholder="Hora">
+
+
+
+ <input type="text"  name="" placeholder="Digite o local de retiradas">
+     <input type="" name="" placeholder="Data ">
+     <input type="text"  name="" placeholder="Hora">
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ALUGUE DE CARROS</title>
+    <link rel="stylesheet" href="style03.css">
+</head>
+<body>
+    <main>
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTV7QqdXqZB7Rr6OM_id-_VYk2ejmm5EDFfMQ&s" alt="imagem">
+    </main>
+
+    <nav class="app">
+        <ul>
+            <li>Grupo de carro</li>
+            <li>Rede de agencias</li>
+        </ul>
+    </nav>
+
+    <form >
+
+
+
+        <form>
+    <input type="text" name="local" placeholder="Digite o local de retirada"><br><br>
+     <input type="date" name="data"><br><br>
+     <input type="time" name="hora"><br><br>
+
+    
+
+         </form>
+
+</body>
+</html>
